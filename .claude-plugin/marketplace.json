@@ -1,0 +1,14 @@
+{
+  "name": "evr-department",
+  "description": "Claude Code plugins maintained for the EVR department.",
+  "owner": {
+    "name": "yufengbosch"
+  },
+  "plugins": [
+    {
+      "name": "evr-department-skills",
+      "source": "./",
+      "description": "Office documents, presentations, spreadsheets, data analysis, and meeting notes for the EVR department."
+    }
+  ]
+}

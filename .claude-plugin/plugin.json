@@ -1,0 +1,9 @@
+{
+  "name": "evr-department-skills",
+  "version": "0.2.0",
+  "description": "Shared Agent Skills for Office files, data analysis, and meeting notes.",
+  "author": {
+    "name": "yufengbosch"
+  },
+  "repository": "https://github.com/yufengbosch/EVR-Department-Skills"
+}
