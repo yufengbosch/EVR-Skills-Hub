@@ -1,4 +1,4 @@
-# EVR-Department-Skills
+# EVR Skills Hub
 
 Shared Agent Skills for the EVR department. This repository is a Claude Code plugin marketplace that ships all of its skills in one plugin: `evr-department-skills`.
 
@@ -7,11 +7,11 @@ Shared Agent Skills for the EVR department. This repository is a Claude Code plu
 With Claude Code and Git installed, run these commands once. The plugin is installed for the current user by default; no manual clone or per-skill installation is needed.
 
 ```bash
-claude plugin marketplace add yufengbosch/EVR-Department-Skills
+claude plugin marketplace add yufengbosch/EVR-Skills-Hub
 claude plugin install evr-department-skills@evr-department
 ```
 
-Without GitHub SSH, use `https://github.com/yufengbosch/EVR-Department-Skills.git` as the marketplace source in the first command. For a private repository, installation and updates require read access and Git credentials that work without an interactive prompt.
+Without GitHub SSH, use `https://github.com/yufengbosch/EVR-Skills-Hub.git` as the marketplace source in the first command. For a private repository, installation and updates require read access and Git credentials that work without an interactive prompt.
 
 To update all skills together:
 
