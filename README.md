@@ -13,7 +13,7 @@ claude plugin install evr-skills-hub@evr-skills-hub
 
 Without GitHub SSH, use `https://github.com/yufengbosch/EVR-Skills-Hub.git` as the marketplace source in the first command. For a private repository, installation and updates require read access and Git credentials that work without an interactive prompt.
 
-If you installed a version before `0.5.0`, remove the previous EVR marketplace under `/plugin` > **Marketplaces**, then run the installation commands above. Both the marketplace and plugin IDs changed, so updating the old installation will not migrate it. Update any saved skill commands to use the `/evr-skills-hub:` prefix.
+After installation, run `claude plugin list` to confirm that `evr-skills-hub@evr-skills-hub` is enabled. In a Claude Code session, use the `/evr-skills-hub:` commands listed below.
 
 To update all skills together:
 
