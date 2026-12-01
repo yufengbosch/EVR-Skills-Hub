@@ -8,7 +8,7 @@
     {
       "name": "evr-skills-hub",
       "source": "./",
-      "description": "Office documents, presentations, spreadsheets, meeting notes, skill authoring, and project-specific automation recommendations for the EVR department."
+      "description": "Office documents, presentations, spreadsheets, PDFs, meeting notes, skill authoring, and project-specific automation recommendations for the EVR department."
     }
   ]
 }
