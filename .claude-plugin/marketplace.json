@@ -8,7 +8,7 @@
     {
       "name": "evr-department-skills",
       "source": "./",
-      "description": "Office documents, presentations, spreadsheets, data analysis, and meeting notes for the EVR department."
+      "description": "Office documents, presentations, spreadsheets, meeting notes, skill authoring, and project-specific automation recommendations for the EVR department."
     }
   ]
 }

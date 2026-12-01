@@ -29,10 +29,13 @@ Start a new Claude Code session or run `/reload-plugins` in the current one. To 
 | [docx](skills/docx/SKILL.md) | Create, edit, and review Microsoft Word documents. | `/evr-department-skills:docx` |
 | [pptx](skills/pptx/SKILL.md) | Read, create, and edit PowerPoint presentations. | `/evr-department-skills:pptx` |
 | [xlsx](skills/xlsx/SKILL.md) | Create and edit Excel workbooks, clean tabular data, and build formulas and charts. | `/evr-department-skills:xlsx` |
-| [data-analysis](skills/data-analysis/SKILL.md) | Check data quality, compare groups or periods, and summarize findings. | `/evr-department-skills:data-analysis` |
 | [meeting-notes](skills/meeting-notes/SKILL.md) | Turn meeting records into minutes, decisions, and action items. | `/evr-department-skills:meeting-notes` |
+| [skill-creator](skills/skill-creator/SKILL.md) | Create and revise skills, evaluate their outputs, and optimize when they trigger. | `/evr-department-skills:skill-creator` |
+| [claude-automation-recommender](skills/claude-automation-recommender/SKILL.md) | Recommend existing skills and custom skill ideas based on a project. | `/evr-department-skills:claude-automation-recommender` |
 
-Installing the plugin provides the skill instructions and bundled helpers, not their runtime dependencies. Some Office workflows require Python packages, Node.js packages, LibreOffice, or other command-line tools. Follow the relevant skill's instructions and check which tools are available on your machine.
+For project-specific suggestions, ask the automation recommender: "Recommend skills for this project. Focus on skills only and do not install anything." The recommender can also suggest plugins, hooks, subagents, and MCP servers. It does not install its recommendations or modify project files.
+
+Installing the plugin provides the skill instructions and bundled helpers, not their runtime dependencies. Some Office workflows require Python packages, Node.js packages, LibreOffice, or other command-line tools. Skill Creator's evaluation helpers use Python, and trigger optimization also requires a working `claude` CLI. Follow the relevant skill's instructions and check which tools are available on your machine.
 
 ## Add Skills and Release
 
@@ -49,6 +52,8 @@ claude --plugin-dir .
 
 ## Sources and Licenses
 
-The Office skills are unmodified copies from [anthropics/skills at `e4bb5d9`](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills). They retain their Apache 2.0 license files: [docx](skills/docx/LICENSE.txt), [pptx](skills/pptx/LICENSE.txt), and [xlsx](skills/xlsx/LICENSE.txt). When updating these skills from upstream, import each complete directory, retain its license and notices, and update this source reference.
+The Office skills and Skill Creator are unmodified copies from [anthropics/skills at `e4bb5d9`](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills). They retain their Apache 2.0 license files: [docx](skills/docx/LICENSE.txt), [pptx](skills/pptx/LICENSE.txt), [xlsx](skills/xlsx/LICENSE.txt), and [skill-creator](skills/skill-creator/LICENSE.txt). When updating these skills from upstream, import each complete directory, retain its license and notices, and update this source reference.
 
-The `data-analysis` and `meeting-notes` skills are maintained in this repository. For packaging details, see the [Claude Code marketplace documentation](https://code.claude.com/docs/en/plugin-marketplaces).
+The automation recommender is an unmodified skill from Anthropic's [Claude Code Setup plugin at `d9e78ca`](https://github.com/anthropics/claude-plugins-official/tree/d9e78ca5fbf5333a08959c6a0f0ae8cdda83c938/plugins/claude-code-setup). It includes the upstream [Apache 2.0 license](skills/claude-automation-recommender/LICENSE).
+
+The `meeting-notes` skill is maintained in this repository. For packaging details, see the [Claude Code marketplace documentation](https://code.claude.com/docs/en/plugin-marketplaces).
