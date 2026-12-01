@@ -1,12 +1,12 @@
 {
-  "name": "evr-department",
-  "description": "Claude Code plugins maintained for the EVR department.",
+  "name": "evr-skills-hub",
+  "description": "The EVR Skills Hub marketplace for Claude Code.",
   "owner": {
     "name": "yufengbosch"
   },
   "plugins": [
     {
-      "name": "evr-department-skills",
+      "name": "evr-skills-hub",
       "source": "./",
       "description": "Office documents, presentations, spreadsheets, meeting notes, skill authoring, and project-specific automation recommendations for the EVR department."
     }

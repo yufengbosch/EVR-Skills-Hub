@@ -1,6 +1,6 @@
 # EVR Skills Hub
 
-Shared Agent Skills for the EVR department. This repository is a Claude Code plugin marketplace that ships all of its skills in one plugin: `evr-department-skills`.
+Shared Agent Skills for the EVR department. This repository is a Claude Code plugin marketplace that ships all of its skills in one plugin: `evr-skills-hub`.
 
 ## Install and Update
 
@@ -8,30 +8,32 @@ With Claude Code and Git installed, run these commands once. The plugin is insta
 
 ```bash
 claude plugin marketplace add yufengbosch/EVR-Skills-Hub
-claude plugin install evr-department-skills@evr-department
+claude plugin install evr-skills-hub@evr-skills-hub
 ```
 
 Without GitHub SSH, use `https://github.com/yufengbosch/EVR-Skills-Hub.git` as the marketplace source in the first command. For a private repository, installation and updates require read access and Git credentials that work without an interactive prompt.
 
+If you installed a version before `0.5.0`, remove the previous EVR marketplace under `/plugin` > **Marketplaces**, then run the installation commands above. Both the marketplace and plugin IDs changed, so updating the old installation will not migrate it. Update any saved skill commands to use the `/evr-skills-hub:` prefix.
+
 To update all skills together:
 
 ```bash
-claude plugin marketplace update evr-department
-claude plugin update evr-department-skills@evr-department
+claude plugin marketplace update evr-skills-hub
+claude plugin update evr-skills-hub@evr-skills-hub
 ```
 
-Start a new Claude Code session or run `/reload-plugins` in the current one. To opt into automatic updates, open `/plugin`, go to **Marketplaces**, and enable auto-update for `evr-department`. It is off by default for custom marketplaces.
+Start a new Claude Code session or run `/reload-plugins` in the current one. To opt into automatic updates, open `/plugin`, go to **Marketplaces**, and enable auto-update for `evr-skills-hub`. It is off by default for custom marketplaces.
 
 ## Included Skills
 
 | Skill | Use it to | Claude Code command |
 | --- | --- | --- |
-| [docx](skills/docx/SKILL.md) | Create, edit, and review Microsoft Word documents. | `/evr-department-skills:docx` |
-| [pptx](skills/pptx/SKILL.md) | Read, create, and edit PowerPoint presentations. | `/evr-department-skills:pptx` |
-| [xlsx](skills/xlsx/SKILL.md) | Create and edit Excel workbooks, clean tabular data, and build formulas and charts. | `/evr-department-skills:xlsx` |
-| [meeting-notes](skills/meeting-notes/SKILL.md) | Turn meeting records into minutes, decisions, and action items. | `/evr-department-skills:meeting-notes` |
-| [skill-creator](skills/skill-creator/SKILL.md) | Create and revise skills, evaluate their outputs, and optimize when they trigger. | `/evr-department-skills:skill-creator` |
-| [claude-automation-recommender](skills/claude-automation-recommender/SKILL.md) | Recommend existing skills and custom skill ideas based on a project. | `/evr-department-skills:claude-automation-recommender` |
+| [docx](skills/docx/SKILL.md) | Create, edit, and review Microsoft Word documents. | `/evr-skills-hub:docx` |
+| [pptx](skills/pptx/SKILL.md) | Read, create, and edit PowerPoint presentations. | `/evr-skills-hub:pptx` |
+| [xlsx](skills/xlsx/SKILL.md) | Create and edit Excel workbooks, clean tabular data, and build formulas and charts. | `/evr-skills-hub:xlsx` |
+| [meeting-notes](skills/meeting-notes/SKILL.md) | Turn meeting records into minutes, decisions, and action items. | `/evr-skills-hub:meeting-notes` |
+| [skill-creator](skills/skill-creator/SKILL.md) | Create and revise skills, evaluate their outputs, and optimize when they trigger. | `/evr-skills-hub:skill-creator` |
+| [claude-automation-recommender](skills/claude-automation-recommender/SKILL.md) | Recommend existing skills and custom skill ideas based on a project. | `/evr-skills-hub:claude-automation-recommender` |
 
 For project-specific suggestions, ask the automation recommender: "Recommend skills for this project. Focus on skills only and do not install anything." The recommender can also suggest plugins, hooks, subagents, and MCP servers. It does not install its recommendations or modify project files.
 
