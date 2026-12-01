@@ -51,11 +51,3 @@ claude plugin validate ./.claude-plugin/plugin.json --strict
 claude plugin validate ./skills --strict
 claude --plugin-dir .
 ```
-
-## Sources and Licenses
-
-The Office skills and Skill Creator are unmodified copies from [anthropics/skills at `e4bb5d9`](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills). They retain their Apache 2.0 license files: [docx](skills/docx/LICENSE.txt), [pptx](skills/pptx/LICENSE.txt), [xlsx](skills/xlsx/LICENSE.txt), and [skill-creator](skills/skill-creator/LICENSE.txt). When updating these skills from upstream, import each complete directory, retain its license and notices, and update this source reference.
-
-The automation recommender is an unmodified skill from Anthropic's [Claude Code Setup plugin at `d9e78ca`](https://github.com/anthropics/claude-plugins-official/tree/d9e78ca5fbf5333a08959c6a0f0ae8cdda83c938/plugins/claude-code-setup). It includes the upstream [Apache 2.0 license](skills/claude-automation-recommender/LICENSE).
-
-The `meeting-notes` skill is maintained in this repository. For packaging details, see the [Claude Code marketplace documentation](https://code.claude.com/docs/en/plugin-marketplaces).
