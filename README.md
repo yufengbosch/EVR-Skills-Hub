@@ -1,5 +1,7 @@
 # EVR Skills Hub
 
+![EVR-CN Skills Hub poster: shared Claude Code skills for documents, meeting notes, and skill development.](assets/evr-cn-skills-hub-en.png)
+
 Shared Agent Skills for the EVR department. This repository is a Claude Code plugin marketplace that ships all of its skills in one plugin: `evr-skills-hub`.
 
 ## Install and Update
